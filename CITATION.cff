@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this collection for the educational videos. Cite the original NRC publications separately for technical claims."
+title: "NucHRA Academy"
+authors:
+  - family-names: Xiao
+    given-names: Xingyu
+    affiliation: Tsinghua University
+repository-code: "https://github.com/Crystalxy123/NucHRA-Academy"
+abstract: "Independent Mandarin video lessons on human reliability analysis, nuclear human factors and cognitive engineering."
+keywords:
+  - human reliability analysis
+  - cognitive engineering
+  - IDHEAS
