@@ -1,0 +1,146 @@
+{
+  "n2114": {
+    "number": "NUREG-2114",
+    "title": "Cognitive Basis for Human Reliability Analysis",
+    "year": 2016,
+    "authors": [
+      "April M. Whaley",
+      "Jing Xing",
+      "Ronald L. Boring",
+      "Stacey M. L. Hendrickson",
+      "Jeffrey C. Joe",
+      "Katya L. Le Blanc",
+      "Stephanie L. Morrow"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "NUREG",
+    "accession": "ML16014A045",
+    "web": "https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/sr2114",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML16014A045",
+    "pdf": "https://www.nrc.gov/docs/ML1601/ML16014A045.pdf"
+  },
+  "n2198": {
+    "number": "NUREG-2198",
+    "title": "The General Methodology of An Integrated Human Event Analysis System (IDHEAS-G)",
+    "year": 2021,
+    "authors": [
+      "J. Xing",
+      "Y. J. Chang",
+      "J. DeJesus Segarra"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "NUREG",
+    "accession": "ML21127A272",
+    "web": "https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/sr2198",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML21127A272",
+    "pdf": "https://www.nrc.gov/docs/ML2112/ML21127A272.pdf"
+  },
+  "n2199": {
+    "number": "NUREG-2199, Volume 1",
+    "title": "An Integrated Human Event Analysis System (IDHEAS) for Nuclear Power Plant Internal Events At-Power Application",
+    "year": 2017,
+    "authors": [
+      "Jing Xing",
+      "Gareth Parry",
+      "Mary Presley",
+      "John Forester",
+      "Stacey Hendrickson",
+      "Vinh Dang"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission and Electric Power Research Institute",
+    "kind": "NUREG",
+    "accession": "ML17073A041",
+    "web": "https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/sr2199",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML17073A041",
+    "pdf": "https://www.nrc.gov/docs/ML1707/ML17073A041.pdf"
+  },
+  "n2256": {
+    "number": "NUREG-2256",
+    "title": "Integrated Human Event Analysis System for Event and Condition Assessment (IDHEAS-ECA)",
+    "year": 2022,
+    "authors": [
+      "J. Xing",
+      "Y. J. Chang",
+      "J. DeJesus Segarra"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "NUREG",
+    "accession": "ML22300A117",
+    "web": "https://www.nrc.gov/regulations-legislation/nureg-series-publications/publications-prepared-by-nrc-staff/sr2256",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML22300A117",
+    "pdf": "https://www.nrc.gov/docs/ML2230/ML22300A117.pdf",
+    "supersedes": "RIL 2020-02"
+  },
+  "paper": {
+    "number": null,
+    "title": "Integrated Human Event Analysis System for Human Reliability Data (IDHEAS-DATA)",
+    "year": 2022,
+    "authors": [
+      "Jing Xing",
+      "Y. James Chang",
+      "Jonathan DeJesus Segarra"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "Technical Paper",
+    "accession": "ML22070A148",
+    "web": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML22070A148",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML22070A148",
+    "pdf": "https://www.nrc.gov/docs/ML2207/ML22070A148.pdf",
+    "venue": "Unverified / 待核实",
+    "year_basis": "ADAMS public release",
+    "publisher_status": "NRC is the issuing affiliation and archive. Proceedings publisher unverified / 会议出版机构待核实"
+  },
+  "database": {
+    "number": "RIL 2025-01",
+    "title": "The Integrated Human Event Analysis System - Human Reliability Database (IDHEAS-DATA)",
+    "year": 2025,
+    "authors": [
+      "Jing Xing",
+      "Jonathan DeJesus Segarra"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "RIL",
+    "accession": "ML24358A050",
+    "web": "https://www.nrc.gov/documents-reports/research-information-letters/2025",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML24358A050",
+    "pdf": "https://www.nrc.gov/docs/ML2435/ML24358A050.pdf",
+    "package": "https://www.nrc.gov/docs/ML2435/ML24358A046.html"
+  },
+  "handbook": {
+    "number": "RIL 2025-02",
+    "title": "A Human Error Handbook and Verification of IDHEAS-DATA (Integrated Human Event Analysis System - Human Reliability Data)",
+    "year": 2025,
+    "authors": [
+      "J. Xing",
+      "R. Prasad",
+      "G. Coles",
+      "A. Dalton",
+      "C. Fallon",
+      "B. Jefferson",
+      "M. Lerchen",
+      "P. Mirick"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "RIL",
+    "accession": "ML25071A060",
+    "web": "https://www.nrc.gov/documents-reports/research-information-letters/2025",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML25071A060",
+    "pdf": "https://www.nrc.gov/docs/ML2507/ML25071A060.pdf"
+  },
+  "dep": {
+    "number": "RIL 2021-14",
+    "title": "Integrated Human Event Analysis System Dependency Analysis Guidance (IDHEAS-DEP)",
+    "year": 2021,
+    "authors": [
+      "Michelle Kichline",
+      "Jing Xing",
+      "Y. James Chang"
+    ],
+    "organization": "U.S. Nuclear Regulatory Commission",
+    "kind": "RIL",
+    "accession": "ML21316A107",
+    "web": "https://www.nrc.gov/documents-reports/research-information-letters/2021",
+    "adams": "https://adamswebsearch2.nrc.gov/webSearch2/main.jsp?AccessionNumber=ML21316A107",
+    "pdf": "https://www.nrc.gov/docs/ML2131/ML21316A107.pdf"
+  }
+}

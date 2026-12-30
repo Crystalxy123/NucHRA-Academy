@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" role="img" aria-label="NucHRA Academy">
+<rect width="1200" height="344" fill="#0a2942"/>
+<svg x="540" width="660" height="344" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 344" fill="none">
+ <defs>
+  <linearGradient id="haze" x2="0" y2="1"><stop stop-color="#103551"/><stop offset=".78" stop-color="#167379"/><stop offset="1" stop-color="#1e9c92"/></linearGradient>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#146771"/><stop offset="1" stop-color="#0b324b"/></linearGradient>
+  <linearGradient id="slope"><stop stop-color="#dbf6e5"/><stop offset=".45" stop-color="#8cd6c7"/><stop offset=".46" stop-color="#53aeaa"/><stop offset="1" stop-color="#257e8a"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#a8e4ec" stroke-width=".65" opacity=".13"/></pattern>
+  <pattern id="windows" width="10" height="12" patternUnits="userSpaceOnUse"><path d="M1 4h6" stroke="#8cd6c7" stroke-width="3"/></pattern>
+  <g id="tower"><path d="M0 0C7 45 3 79-20 122h100C57 79 53 45 60 0Z" fill="url(#slope)"/><path d="M5 4Q14 65-12 120M12 4Q22 65 3 120M20 4Q29 65 16 120M29 4V120M38 4Q28 65 44 120M47 4Q36 65 57 120M54 4Q43 65 70 120" stroke="#095367" opacity=".4"/><path d="M-2 0H62M-17 115H77" stroke="#dafff0" stroke-width="3"/></g>
+  <g id="pin"><circle r="8" fill="#0c3550" stroke="#5edec6"/><circle r="3.2" fill="#a9ffdf"/></g>
+  <g id="pine"><path d="M0 0L-8 22H-4L-11 34H11L4 22H8Z" fill="#082d42"/></g>
+ </defs>
+ <path fill="url(#haze)" d="M0 0h660v344H0z"/><path fill="url(#grid)" d="M0 0h660v344H0z"/>
+ <circle cx="440" cy="158" r="104" stroke="#a7fbe3" opacity=".18"/><circle cx="440" cy="158" r="131" stroke="#a7fbe3" stroke-dasharray="2 6" opacity=".4"/>
+ <circle cx="440" cy="158" r="79" fill="#acebd4"/>
+ <path d="M0 227 80 195 147 211 233 145 275 175 316 162 369 191 427 183 513 204 600 139 660 158V274H0Z" fill="#267f86"/>
+ <path d="m0 259 178-48 39 10 61-26 36 17 104-18 103 6 100-33 39 12v85H0" fill="#115368"/>
+ <path d="M0 242H660V344H0Z" fill="url(#sea)"/>
+ <path d="M50 192 200 104H300L357 47H540l66 66h54M200 104l37 37h57m246-94 24-24" stroke="#79edd2" opacity=".74" stroke-dasharray="4 5"/>
+ <use href="#pin" x="200" y="104"/><use href="#pin" x="300" y="104"/><use href="#pin" x="357" y="47"/><use href="#pin" x="540" y="47"/><use href="#pin" x="606" y="113"/>
+ <g transform="translate(486 146) scale(.73)"><use href="#tower"/></g><use href="#tower" x="391" y="108"/>
+ <path d="M335 223v-59a34 34 0 0 1 68 0v59" fill="url(#slope)" stroke="#12415a" stroke-width="2"/><path d="M337 164h64m-64 6h64M356 136v65M378 132v69" stroke="#1c7181"/>
+ <path d="M308 228v-33h70v33m0 0v-26h79v28m0 0v-39h54v43" fill="#103950" stroke="#aedfd1" stroke-width="2"/>
+ <path d="M312 200h62v27h-62zm71 8h70v19h-70zm79-11h47v33h-47z" fill="url(#windows)"/>
+ <path d="M287 230h235l26 13H252Z" fill="#082e44"/><path d="M264 241h248" stroke="#8ce9dc" stroke-width="2"/>
+ <path d="M197 256 562 150 190 215Z" fill="#f6e6a5" opacity=".22"/>
+ <path d="M538 253l14-89h21l14 89Z" fill="#d9f7df"/><path d="M545 210l32-19 3 18-39 21Zm5-29 21-17h-19Z" fill="#e66a4d"/>
+ <path d="M547 165h31m-34-4h38m-30-4v-16h21v16" stroke="#0c324a" stroke-width="4"/><path d="M554 143h17v14h-17Z" fill="#ffda83"/><path d="M545 140l17-13 18 13Z" fill="#ff8864"/><path d="M562 127v-14" stroke="#102f44" stroke-width="3"/>
+ <use href="#pine" x="603" y="205"/><use href="#pine" x="624" y="192"/><use href="#pine" x="642" y="200"/>
+ <path d="m452 284 71-41 26-4 38 4 35-19 38 2v58Z" fill="#082c42"/>
+ <path d="M0 249h410m-279 15h144m131 6h76m-125 15h63m97 8h89M45 299h178m12 21h180m12-13h55m-310-31h44m33-20h36m-13 44h53m-185-15h44" stroke="#5dcec1" opacity=".55" stroke-width="2"/>
+ <g transform="translate(293 276)"><path d="M-52 1H53L33 17H-34Z" fill="#f88763"/><path d="M-48 4h94l-10 8h-74z" fill="#0a3145"/><path d="M-35-18h59V0h-59Zm13-14h29v14h-29Z" fill="#f4e7bd"/><path stroke="#11354a" stroke-width="7" stroke-dasharray="8 4" d="M-32-9h54m-41-16h24"/><path d="M-26-34H13" stroke="#ef8055" stroke-width="4"/><path d="M-37 18h86m-76 6h45" stroke="#c5fef0" stroke-width="2"/></g>
+ <path d="M255 87q7-4 13 2q4-8 11-9m210 15q7-4 13 2 4-8 11-9m4-14q4-2 8 2 3-6 8-7" stroke="#e5f7ea" stroke-width="2"/>
+</svg>
+
+<linearGradient id="fade"><stop stop-color="#0a2942"/><stop offset="1" stop-color="#0a2942" stop-opacity="0"/></linearGradient>
+<rect x="540" width="245" height="344" fill="url(#fade)"/>
+<g font-family="Arial, sans-serif" fill="#fcfffd">
+<path d="M59 78h34" stroke="#59ddc3" stroke-width="4"/>
+<text x="106" y="84" font-size="16" fill="#7fedd2" letter-spacing="3">OPEN VIDEO LIBRARY</text>
+<text x="54" y="172" font-weight="bold" font-size="65" letter-spacing="-2">NucHRA Academy</text>
+<text x="58" y="223" font-size="24">Visualizing Nuclear Human Reliability Analysis</text>
+<text x="58" y="274" font-size="19" fill="#91e7d9" letter-spacing="3">核电人因可靠性开放课堂</text>
+</g></svg>

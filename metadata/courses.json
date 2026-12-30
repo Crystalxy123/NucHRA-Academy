@@ -1,0 +1,252 @@
+[
+  {
+    "id": "01",
+    "folder": "01_NUREG-2114_Cognitive-Foundations",
+    "tag": "nureg-2114",
+    "method": "NUREG-2114",
+    "sources": [
+      "n2114"
+    ],
+    "en": {
+      "title": "Cognitive Foundations of Human Reliability Analysis",
+      "short": "Cognitive foundations",
+      "question": "What can a missed delivery tell us about cognition?",
+      "intro": "A parcel misses the ferry. Five replays connect the same outcome to different cognitive functions.",
+      "goals": [
+        "Distinguish a missed cue from an interpretation error.",
+        "Relate an observable failure to a mechanism and its context."
+      ],
+      "terms": [
+        "Macrocognition",
+        "Inattentional blindness",
+        "Sensemaking",
+        "Teamwork"
+      ]
+    },
+    "zh": {
+      "title": "人因可靠性分析的认知基础",
+      "short": "认知基础",
+      "question": "包裹没有上船，能据此判断人在哪个环节出了错吗？",
+      "intro": "用五次回放解释同一个结果如何对应不同的认知功能。",
+      "goals": [
+        "区分线索遗漏和理解偏差。",
+        "把可观察的失误与认知机制、情景条件联系起来。"
+      ],
+      "terms": [
+        "宏观认知",
+        "无意视盲",
+        "意义建构",
+        "团队协作"
+      ]
+    }
+  },
+  {
+    "id": "02",
+    "folder": "02_IDHEAS-G_General-Methodology",
+    "tag": "idheas-g",
+    "method": "IDHEAS-G",
+    "sources": [
+      "n2198"
+    ],
+    "en": {
+      "title": "General Methodology of IDHEAS",
+      "short": "General methodology",
+      "question": "How do we turn a story into an analysable human action?",
+      "intro": "A last-minute change of pier ties the four stages of IDHEAS-G together.",
+      "goals": [
+        "Specify a success criterion and time window.",
+        "Link tasks and context to failure probability and recovery."
+      ],
+      "terms": [
+        "Human failure event (HFE)",
+        "Performance-influencing factor (PIF)",
+        "Human error probability (HEP)",
+        "Dependency"
+      ]
+    },
+    "zh": {
+      "title": "IDHEAS 通用方法与四个阶段",
+      "short": "通用方法",
+      "question": "怎样把临时改港的故事变成可以分析的人员行动？",
+      "intro": "从通知贴出到船员签收，串联 IDHEAS-G 的四个阶段。",
+      "goals": [
+        "写出成功准则与时间窗。",
+        "将任务和情景与失误概率、补救机会联系起来。"
+      ],
+      "terms": [
+        "人因失效事件（HFE）",
+        "绩效影响因素（PIF）",
+        "人因失误概率（HEP）",
+        "依赖性"
+      ]
+    }
+  },
+  {
+    "id": "03",
+    "folder": "03_NUREG-2199_IDHEAS-Application",
+    "tag": "nureg-2199",
+    "method": "NUREG-2199",
+    "sources": [
+      "n2199"
+    ],
+    "en": {
+      "title": "HRA for Nuclear Power Plant Internal Events at Power",
+      "short": "Internal events",
+      "question": "When does a wrong action become a failed crew response?",
+      "intro": "Bag 17 illustrates how the at-power internal-events method represents trained crew response and recovery.",
+      "goals": [
+        "Map a response and its recovery branches.",
+        "Interpret decision paths and expert estimates without double counting."
+      ],
+      "terms": [
+        "Crew response diagram",
+        "Crew failure mode",
+        "Decision tree",
+        "Recovery credit"
+      ]
+    },
+    "zh": {
+      "title": "核电厂功率运行内部事件人因可靠性分析",
+      "short": "功率运行内部事件",
+      "question": "个人选错出口，班组响应一定失败了吗？",
+      "intro": "借十七号邮袋的故事，理解功率运行内部事件方法如何描述受训班组的响应与补救。",
+      "goals": [
+        "画出响应路径和补救分支。",
+        "解读决策树与专家估计，避免重复计算。"
+      ],
+      "terms": [
+        "班组响应图",
+        "班组失效模式",
+        "决策树",
+        "补救机会"
+      ]
+    }
+  },
+  {
+    "id": "04",
+    "folder": "04_NUREG-2256_IDHEAS-ECA",
+    "tag": "idheas-eca",
+    "method": "NUREG-2256",
+    "sources": [
+      "n2256"
+    ],
+    "en": {
+      "title": "Event and Condition Assessment",
+      "short": "Event assessment",
+      "question": "How does the available evidence change an assessment?",
+      "intro": "A green check hides an unclaimed request. Reconstruct the timeline before applying IDHEAS-ECA. NUREG-2256 supersedes RIL 2020-02.",
+      "goals": [
+        "Locate a failure within five functions.",
+        "Compare time and cognitive contributions in the worked examples."
+      ],
+      "terms": [
+        "IDHEAS-ECA",
+        "Cognitive failure mode",
+        "Time uncertainty",
+        "Sensitivity"
+      ]
+    },
+    "zh": {
+      "title": "事件与状况评估",
+      "short": "事件与状况评估",
+      "question": "哪些证据会改变对事件的判断？",
+      "intro": "从亮起绿勾却无人接单的请求重建时间线。IDHEAS-ECA 采用已取代 RIL 2020-02 的 NUREG-2256。",
+      "goals": [
+        "从五种功能中定位失效环节。",
+        "在算例中比较时间与认知因素的贡献。"
+      ],
+      "terms": [
+        "IDHEAS-ECA",
+        "认知失效模式",
+        "时间不确定性",
+        "敏感性"
+      ]
+    }
+  },
+  {
+    "id": "05",
+    "folder": "05_IDHEAS-DATA_Human-Reliability-Data",
+    "tag": "idheas-data",
+    "method": "IDHEAS-DATA",
+    "sources": [
+      "paper",
+      "database",
+      "handbook"
+    ],
+    "en": {
+      "title": "Human Reliability Data Integration and Quantification",
+      "short": "Human reliability data",
+      "question": "Which observations belong in the denominator?",
+      "intro": "Follow a missing boat number, a sorting machine and a disputed count through three distinct sources. Read the technical paper, the database report and the verification handbook in sequence.",
+      "goals": [
+        "Match the task, unit and context before comparing rates.",
+        "Trace conflicting denominators to their tables and document what remains uncertain."
+      ],
+      "terms": [
+        "IDTABLE",
+        "Exposure",
+        "Confounding",
+        "Observed frequency",
+        "Verification"
+      ]
+    },
+    "zh": {
+      "title": "人因可靠性数据集成与量化",
+      "short": "人因可靠性数据",
+      "question": "计算失误率时，哪些观察可以计入分母？",
+      "intro": "从漏报船号到自动分拣，再到核对七次失误的分母。依次阅读技术论文、数据库报告和核查手册。",
+      "goals": [
+        "比较失误率前，核对任务、统计单位与情景。",
+        "回溯表格和原始出处，保留尚未解决的差异。"
+      ],
+      "terms": [
+        "IDTABLE",
+        "机会数",
+        "混杂因素",
+        "观察频率",
+        "数据核查"
+      ]
+    }
+  },
+  {
+    "id": "06",
+    "folder": "06_IDHEAS-DEP_Dependency-Analysis",
+    "tag": "idheas-dep",
+    "method": "IDHEAS-DEP",
+    "sources": [
+      "dep"
+    ],
+    "en": {
+      "title": "Human Failure Dependency Analysis",
+      "short": "Dependency analysis",
+      "question": "How can one failure change the next task?",
+      "intro": "A dispatch system copies the last destination. Trace what the second worker inherits from the first.",
+      "goals": [
+        "Distinguish shared conditions from dependency.",
+        "Compare screening and detailed analysis and interpret conditional probabilities."
+      ],
+      "terms": [
+        "IDHEAS-DEP",
+        "Cognitive dependency",
+        "Resource sharing",
+        "Joint probability"
+      ]
+    },
+    "zh": {
+      "title": "人因失误事件依赖性分析",
+      "short": "依赖性分析",
+      "question": "前一次失误怎样改变后续任务？",
+      "intro": "派单系统沿用上一单地址，追踪第二位配送员接手时发生了哪些变化。",
+      "goals": [
+        "区分共同条件与依赖关系。",
+        "比较筛选和详细分析，解释条件概率。"
+      ],
+      "terms": [
+        "IDHEAS-DEP",
+        "认知依赖",
+        "资源共享",
+        "联合概率"
+      ]
+    }
+  }
+]
