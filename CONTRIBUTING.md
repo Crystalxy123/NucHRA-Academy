@@ -38,9 +38,9 @@ git push origin main
 python3 scripts/academy.py check --online
 ```
 
-`sync` stages byte-identical copies in ignored `build/videos/` and regenerates the library. `upload` only publishes locally staged, cataloged files. It checks remote digests and never clobbers a release asset. To retry another staging directory use `upload --input PATH`. A missing release for a new topic is created as a draft. Inspect it and publish it on GitHub before pushing the catalog. GitHub Pages serves the root of main. Run the online check after deployment.
+`sync` stages byte-identical copies in ignored `build/videos/` and regenerates the library. `upload` only publishes locally staged, cataloged files. It checks remote digests and never clobbers a release asset. To retry another staging directory use `upload --input PATH`. A missing release for a new topic is created as a draft. Inspect it and publish it on GitHub before pushing the catalog. GitHub Pages serves the root of main. Run the online check after deployment. Pushes to main and pull requests run the local checks on GitHub. A manual run of the Course catalog workflow also checks public URLs.
 
-同步只生成本地副本和目录。增量上传会比对 GitHub 校验值，跳过已有文件，同名冲突会中止。新专题首次创建草稿时，需先在 GitHub 核对并发布草稿，再推送目录。Pages 从 main 根目录自动部署，部署完成后再做在线检查。若 GitHub 的文件限制变化，请按[官方说明](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)调整。任何超限副本都需单独核对课件清晰度。
+同步只生成本地副本和目录。增量上传会比对 GitHub 校验值，跳过已有文件，同名冲突会中止。新专题首次创建草稿时，需先在 GitHub 核对并发布草稿，再推送目录。Pages 从 main 根目录自动部署，部署完成后再做在线检查。推送 main 或发起拉取请求时，GitHub 会自动执行本地校验。手动运行 Course catalog 工作流还会检查公开链接。若 GitHub 的文件限制变化，请按[官方说明](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)调整。任何超限副本都需单独核对课件清晰度。
 
 ## Provenance · 来源
 
